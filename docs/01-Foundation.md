@@ -18,9 +18,9 @@ Links:
  
 ## Steps
 
-- [ ] Set a static IP (NetworkManager)
-- [ ] Create users: admin, dev, intern
-- [ ] Create groups and add users to them
+- [x] Set a static IP (NetworkManager)
+- [x] Create users: admin, dev, intern
+- [x] Create groups and add users to them
 - [ ] Give `dev` one specific command in `sudoers` (least privilege)
 - [ ] Create a shared folder with SGID and the sticky bit
 - [ ] Verify permissions with `ls -l` and test as each user

@@ -1,7 +1,8 @@
 ---
 tags:
+  - project
 date: 2026-12-01
-status: in-progress
+status: done
 ---
 ## The design 
 | Group                   | Members    | Purpose                            |
@@ -93,5 +94,6 @@ dev
 dev@sysadmin-VirtualBox:~$ 
 ```
 
->[!tip] **What i learned ** :
+**What i learned**  :
 >I learned that one machine (server)  can split  to several groups to put roles for every one of them 
+

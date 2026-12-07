@@ -1,6 +1,6 @@
 ---
 tags:
-  - phase1
+  - project
 date: 2026-11-21
 status: done
 Links:
