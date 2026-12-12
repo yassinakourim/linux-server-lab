@@ -31,21 +31,16 @@ Links:
 - [x]  `00-setup.md` written and pushed
 
 ## Phase 1: Foundation
-- [ ] Set a static IP (check Netplan: `/etc/netplan/`)
-- [ ] Update the system: `apt update && apt dist-upgrade`
-- [ ] Create users: admin, dev, intern
-- [ ] Create groups and add users to them
-- [ ] Give `dev` one specific command in `sudoers` (least privilege)
-- [ ] Create a shared folder with SGID and the sticky bit
-- [ ] Verify permissions with `ls -l` and test as each user
-- [ ] Take snapshot: `baseline-before-hardening`
+- [x] Set a static IP (check Netplan: `/etc/netplan/`)
+- [x] Update the system: `apt update && apt dist-upgrade`
+- [x] Create users: admin, dev, intern
+- [x] Create groups and add users to them
+- [x] Give `dev` one specific command in `sudoers` (least privilege)
+- [x] Create a shared folder with SGID and the sticky bit
+- [x] Verify permissions with `ls -l` and test as each user
+- [x] Take snapshot: `baseline-before-hardening`
 
 ## Phase 2: Services
-- [ ] Connect to the VM from Kali over SSH
-- [ ] Generate an SSH key pair and copy it with `ssh-copy-id`
-- [ ] Edit `/etc/ssh/sshd_config`: disable password login
-- [ ] Edit `/etc/ssh/sshd_config`: disable root login
-- [ ] Restart SSH and test from a second terminal before closing the first
 - [ ] Install and configure fail2ban
 - [ ] Install Apache or Nginx and publish a simple page
 - [ ] Write a small script (for example, a disk usage report)
